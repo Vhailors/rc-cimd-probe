@@ -1,0 +1,10 @@
+{
+ "client_id": "https://vhailors.github.io/rc-cimd-probe/client.json",
+ "client_name": "rc-falsification-probe",
+ "token_endpoint_auth_method": "none",
+ "grant_types": [
+  "client_credentials"
+ ],
+ "response_types": [],
+ "scope": "mcp:read"
+}
