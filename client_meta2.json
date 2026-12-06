@@ -1,0 +1,20 @@
+{
+ "client_id": "https://raw.githubusercontent.com/Vhailors/rc-cimd-probe/master/client_meta2.json",
+ "client_id_issued_at": 1765047000,
+ "client_name": "RC Device Flow Probe",
+ "redirect_uris": [
+  "https://mcp.tangem.org/oauth/callback",
+  "http://127.0.0.1:33918/callback"
+ ],
+ "token_endpoint_auth_method": "private_key_jwt",
+ "grant_types": [
+  "authorization_code",
+  "urn:ietf:params:oauth:grant-type:device_code",
+  "client_credentials"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "scope": "openid profile email mcp",
+ "jwks_uri": "https://raw.githubusercontent.com/Vhailors/rc-cimd-probe/master/jwks.json"
+}
