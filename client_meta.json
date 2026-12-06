@@ -1,5 +1,5 @@
 {
- "client_id": "https://raw.githubusercontent.com/Vhailors/rc-cimd-probe/main/client_meta.json",
+ "client_id": "https://raw.githubusercontent.com/Vhailors/rc-cimd-probe/master/client_meta.json",
  "client_id_issued_at": 1765047000,
  "client_name": "RC Device Flow Probe",
  "redirect_uris": [
@@ -16,5 +16,5 @@
   "code"
  ],
  "scope": "openid profile email mcp",
- "jwks_uri": "https://raw.githubusercontent.com/Vhailors/rc-cimd-probe/main/jwks.json"
+ "jwks_uri": "https://raw.githubusercontent.com/Vhailors/rc-cimd-probe/master/jwks.json"
 }
